@@ -40,8 +40,8 @@ python -m src.face.extract_au --backend openface \
        --openface-bin /path/to/FeatureExtraction           # лицо, долго; можно прервать и продолжить
 
 # 3. Одномодальные модели
-python -m src.audio.train --labels valence3
-python -m src.face.train  --labels valence3
+python -m src.audio.train --labels valence3 --cv   # --cv: ещё и 5 фолдов по актёрам
+python -m src.face.train  --labels valence3 --cv
 
 # 4. Объединение
 python -m src.fusion.late_fusion  --labels valence3
@@ -62,6 +62,14 @@ python -m pytest -q
 
 Основная — macro-F1, дополнительно UAR и accuracy. Слияние сравнивается с каждой моделью
 тестом Макнемара, у всех метрик есть бутстреп-интервалы 95% (`results/metrics_late_*.json`).
+Для итоговых цифр — 5 фолдов по актёрам (`--cv`): среднее ± std в `results/metrics_<имя>_<labels>_cv.json`.
+
+## Текущие результаты (голос, eGeMAPS + логистическая регрессия)
+
+| Метки | macro-F1, 5 фолдов | macro-F1, test | Accuracy, test |
+| --- | --- | --- | --- |
+| valence3 | 0,550 ± 0,022 | 0,58 [0,55–0,61] | 62% |
+| emotion6 | 0,509 ± 0,026 | 0,53 [0,50–0,56] | 53% |
 
 ## Как добавить свою модель
 

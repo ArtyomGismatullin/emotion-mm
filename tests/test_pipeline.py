@@ -12,6 +12,7 @@ import pytest
 from src.common import crema_d, labels, splits
 from src.common.metrics import mcnemar
 from src.common.train_tabular import run as train_run
+from src.common.train_tabular import run_cv
 from src.face.extract_au import aggregate_au_frames
 from src.fusion.late_fusion import run as late_run
 
@@ -106,6 +107,21 @@ def test_end_to_end(fake_crema, tmp_path, scheme):
     # две независимые зашумлённые модальности: слияние не должно быть хуже худшей
     assert res["test"]["fusion"]["macro_f1"] >= min(mf["test"]["macro_f1"], ma["test"]["macro_f1"])
     json.loads((out / f"metrics_late_{scheme}.json").read_text())
+
+
+def test_cross_validation(fake_crema, tmp_path):
+    idx = crema_d.build_index(fake_crema)
+    split_csv = tmp_path / "split.csv"
+    splits.make_split(idx).to_csv(split_csv, index=False)
+    feats = tmp_path / "f.csv"
+    _synthetic_features(idx, 1.0, 3).to_csv(feats, index=False)
+    out = tmp_path / "results"
+    m = run_cv(feats, "audio", "emotion6", split_csv, out)
+    assert m["n_folds"] == 5 and 0 <= m["cv"]["macro_f1"]["mean"] <= 1
+    oof = pd.read_csv(out / "preds_audio_emotion6_cv.csv")
+    assert len(oof) == len(idx) and oof.clip_id.is_unique  # каждый клип предсказан ровно один раз
+    train_run(feats, "audio", "emotion6", split_csv, out)
+    assert (out / "model_audio_emotion6.joblib").exists()
 
 
 def test_mcnemar_identical():
