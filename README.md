@@ -37,7 +37,8 @@ python -m src.common.crema_d --root data/raw/CREMA-D
 # 2. Признаки
 python -m src.audio.extract_egemaps                        # голос, ~10–20 мин
 python -m src.face.extract_au --backend openface \
-       --openface-bin /path/to/FeatureExtraction           # лицо, долго; можно прервать и продолжить
+       --openface-bin C:/tools/OpenFace_2.2.0_win_x64/FeatureExtraction.exe \
+       --openface-model model/main_clnf_general.txt        # лицо, ~2 с на клип (~4 ч на всё); можно прервать и продолжить
 
 # 3. Одномодальные модели
 python -m src.audio.train --labels valence3 --cv   # --cv: ещё и 5 фолдов по актёрам
