@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+
+data/raw/
+data/features/
+data/*.csv
+!data/splits/
+results/
+
+docs/papers/

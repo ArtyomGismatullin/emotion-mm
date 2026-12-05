@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+pytest
+
+# голос
+opensmile
+
+# лицо: OpenFace 2.0 ставится отдельно (C++), либо Py-Feat
+# py-feat
+
+# демо
+# gradio
