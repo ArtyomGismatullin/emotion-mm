@@ -28,7 +28,7 @@ def main():
         feature_level=opensmile.FeatureLevel.Functionals,
     )
 
-    index = pd.read_csv(args.index).fillna("")
+    index = pd.read_csv(args.index, keep_default_na=False)
     index = index[index.audio_path != ""]
     if args.limit:
         index = index.head(args.limit)

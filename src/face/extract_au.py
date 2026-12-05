@@ -10,8 +10,14 @@
 Покадровые AU сворачиваются в один вектор на клип: mean / std / max по интенсивностям
 и доля кадров с AU для наличия. Кадры, где лицо не найдено, отбрасываются.
 
+Windows: готовая сборка OpenFace 2.2.0 (OpenFace_2.2.0_win_x64.zip со страницы релизов).
+Детектор по умолчанию (CE-CLM) требует отдельно скачать CEN patch experts
+(download_models.ps1 в папке OpenFace). Без них работает детектор CLNF из коробки:
+  --openface-model model/main_clnf_general.txt
+Путь к модели — относительно папки с FeatureExtraction.exe.
+
 Примеры:
-  python -m src.face.extract_au --backend openface --openface-bin /path/to/FeatureExtraction
+  python -m src.face.extract_au --backend openface --openface-bin C:/tools/OpenFace/FeatureExtraction.exe          --openface-model model/main_clnf_general.txt --limit 20
   python -m src.face.extract_au --backend pyfeat --limit 20   # быстрый пробный прогон
 """
 
@@ -47,10 +53,17 @@ def aggregate_au_frames(frames: pd.DataFrame) -> dict:
     return feats
 
 
-def run_openface(video_path: str, openface_bin: str) -> pd.DataFrame:
+LFS_POINTER_MAX_BYTES = 1024  # непрокачанный файл Git LFS — текстовый указатель на ~130 байт
+
+
+def run_openface(video_path: str, openface_bin: str, model: str = "") -> pd.DataFrame:
+    cmd = [openface_bin, "-f", str(Path(video_path).resolve()), "-aus", "-q"]
+    if model:
+        cmd += ["-mloc", model]
     with tempfile.TemporaryDirectory() as tmp:
-        subprocess.run([openface_bin, "-f", video_path, "-out_dir", tmp, "-aus", "-q"],
-                       check=True, capture_output=True)
+        # запускаем из папки OpenFace: пути к моделям у него относительные
+        subprocess.run(cmd + ["-out_dir", tmp], check=True, capture_output=True,
+                       cwd=Path(openface_bin).resolve().parent)
         csv = next(Path(tmp).glob("*.csv"))
         return pd.read_csv(csv)
 
@@ -73,10 +86,12 @@ def main():
     ap.add_argument("--out", default="data/features/face_au.csv")
     ap.add_argument("--backend", choices=["openface", "pyfeat"], default="openface")
     ap.add_argument("--openface-bin", default="FeatureExtraction")
+    ap.add_argument("--openface-model", default="",
+                    help="Модель детектора лица, например model/main_clnf_general.txt (без CEN-файлов)")
     ap.add_argument("--limit", type=int, default=0, help="Обработать только первые N клипов (для проверки)")
     args = ap.parse_args()
 
-    index = pd.read_csv(args.index).fillna("")
+    index = pd.read_csv(args.index, keep_default_na=False)
     index = index[index.video_path != ""]
     if args.limit:
         index = index.head(args.limit)
@@ -90,8 +105,12 @@ def main():
     for i, row in enumerate(index.itertuples(), 1):
         if row.clip_id in done:
             continue
+        if Path(row.video_path).stat().st_size < LFS_POINTER_MAX_BYTES:
+            print(f"[{i}] {row.clip_id}: файл не скачан (указатель Git LFS), выполните git lfs pull")
+            continue
         try:
-            frames = (run_openface(row.video_path, args.openface_bin) if args.backend == "openface"
+            frames = (run_openface(row.video_path, args.openface_bin, args.openface_model)
+                      if args.backend == "openface"
                       else run_pyfeat(row.video_path))
             feats = {"clip_id": row.clip_id, **aggregate_au_frames(frames)}
         except Exception as e:  # один битый файл не должен ронять весь прогон
