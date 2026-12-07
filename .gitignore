@@ -5,9 +5,10 @@ __pycache__/
 .ipynb_checkpoints/
 
 data/raw/
-data/features/
+data/features/*
+!data/features/audio_egemaps.csv
+!data/features/face_au.csv
 data/*.csv
 !data/splits/
-results/
 
 docs/papers/
