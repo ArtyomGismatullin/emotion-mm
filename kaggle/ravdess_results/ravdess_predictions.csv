@@ -1,0 +1,673 @@
+benchmark,mode,clip_id,actor_id,actor_emotion,intensity,statement,repetition,face_emotion,voice_valence,source_file,member,media_sha256,perceived_face_emotion,perceived_voice_valence,face_votes_json,voice_votes_json,face_consensus,voice_consensus,pred_face_emotion,pred_voice_valence,diagnostic_face_emotion,diagnostic_voice_valence,strict_json,raw_response,format_error
+RAVDESS,base_av,01-01-01-01-01-02-01,1,neutral,1,1,2,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-01-02-01.mp4,7685cc3f4c3f46f37fb6fac3545f7836823613975005cd19866f28950b860490,neutral,,"[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""calm""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral""]",0.7,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-01-01,1,neutral,1,2,1,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-02-01-01.mp4,19de8e741e52a04ad1ca887259727e91035366bbb02d382af71a2de495a2b2c0,neutral,,"[""calm"", ""none"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""sad""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""calm"", ""none"", ""neutral"", ""neutral"", ""calm""]",0.6,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-01-01,1,neutral,1,1,1,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-01-01-01.mp4,e4f25a8061367784e4272a2963a653557a4f58bcbc9b5272ae329066bf84d160,,,"[""calm"", ""calm"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.6,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-02-01,1,neutral,1,2,2,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-02-02-01.mp4,1c6c40b797bb82d157bb4fb41be5a627f419c4f8b536a8a8b5b34d97e2424599,neutral,,"[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""calm""]","[""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.6,0.9,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-01-01,1,happy,1,1,1,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-01-01-01-01.mp4,3773482b1c7e19cf26cc6c66383b6c6e54976d88f1a6c260f0a87179930c869a,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""happy""]","[""neutral"", ""surprise"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""calm"", ""sad""]",0.9,0.5,,,neutral,positive,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-02-01,1,happy,1,1,2,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-01-01-02-01.mp4,aeeedbc8c7b73521d41a994b76f84db87f82e0821b418e8ddcada84c28db0909,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""happy""]","[""calm"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""calm""]",0.9,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-02-01-02-01,1,happy,2,1,2,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-02-01-02-01.mp4,d1bd583f6d0240f8cca6bbc9cb650d1ccaad38bc034810063a0cedc1953b8fb4,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""calm"", ""neutral"", ""surprise"", ""happy"", ""neutral"", ""neutral"", ""fear"", ""neutral"", ""surprise"", ""happy""]",1.0,0.4,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-02-02-01,1,happy,1,2,2,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-01-02-02-01.mp4,fcbe314375d54572bd98881857141e6e6265671e643ae574ef7abeadf09846ab,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""sad"", ""happy"", ""happy"", ""neutral""]","[""sad"", ""neutral"", ""neutral"", ""angry"", ""neutral"", ""neutral"", ""calm"", ""surprise"", ""neutral"", ""neutral""]",0.8,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-02-02-01-01,1,sad,2,2,1,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-02-02-01-01.mp4,ec99fc416e222c2125f5f8a0af889e3b90d4416708b87d7d93338cdb5948551d,sad,,"[""sad"", ""sad"", ""none"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""sad"", ""neutral"", ""sad"", ""neutral"", ""neutral""]",0.9,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-01-01-01,1,sad,1,1,1,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-01-01-01-01.mp4,dd868fd040e4173457d836d8d2254d82454d0576322161725ad89b9b74deb813,sad,,"[""angry"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""angry"", ""sad"", ""fear"", ""sad""]","[""neutral"", ""calm"", ""sad"", ""calm"", ""calm"", ""fear"", ""fear"", ""fear"", ""surprise"", ""none""]",0.7,0.3,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-01-02-01,1,sad,1,1,2,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-01-01-02-01.mp4,9baa4bf867c77119a549ccba094a5de5b3efa8714aa03cff15524aad293bb988,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""none"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""calm"", ""neutral"", ""sad"", ""calm"", ""sad"", ""sad"", ""sad"", ""disgust"", ""sad""]",0.9,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-02-02-01,1,sad,1,2,2,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-01-02-02-01.mp4,5cdf9ea9a876155b902f2480c490840c616c13765bab5a5c380304787b1f3b0e,,,"[""sad"", ""sad"", ""fear"", ""sad"", ""fear"", ""calm"", ""sad"", ""calm"", ""neutral"", ""sad""]","[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral""]",0.5,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-01-01-01,1,angry,2,1,1,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-02-01-01-01.mp4,1411ce319d91004011b81e97319fe26cd8360ed77c3a5535418fcacca6f7a7fd,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""surprise"", ""angry""]","[""angry"", ""fear"", ""angry"", ""angry"", ""angry"", ""angry"", ""fear"", ""angry"", ""angry"", ""angry""]",0.9,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-02-01-01,1,angry,1,2,1,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-01-02-01-01.mp4,03b1a80d8824ebd0256299f9e3bba03c567c640d598e93c16f2266638c517a41,,,"[""disgust"", ""fear"", ""fear"", ""angry"", ""neutral"", ""calm"", ""neutral"", ""angry"", ""neutral"", ""angry""]","[""calm"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""calm"", ""surprise""]",0.3,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-01-02-01,1,angry,1,1,2,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-01-01-02-01.mp4,47f86a3767f9d690f56923b447e12c25e58d2c2e013a6f027771f2e81a0beb61,angry,,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""surprise"", ""angry"", ""none"", ""happy"", ""disgust"", ""surprise"", ""angry"", ""disgust"", ""neutral"", ""disgust""]",1.0,0.3,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-01-02-01,1,angry,2,1,2,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-02-01-02-01.mp4,64915058f8c633e0f5d799ff65a795b29ea257a27475345d11ef7b193ee512ab,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""disgust"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""sad"", ""angry""]",1.0,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-02-01-01,1,fear,2,2,1,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-02-02-01-01.mp4,dada45ee4f7656bdc305a9a7a1c60f3005c5b2b3d896d2653c5eda8075849c18,,negative,"[""angry"", ""fear"", ""angry"", ""angry"", ""fear"", ""angry"", ""fear"", ""none"", ""fear"", ""fear""]","[""fear"", ""fear"", ""disgust"", ""sad"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear""]",0.5,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-02-02-01,1,fear,1,2,2,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-01-02-02-01.mp4,7ba657cc30a79fe500854aa0ee4c68d49bcce1d23dfe58967f03739a52949ecb,,negative,"[""fear"", ""angry"", ""surprise"", ""fear"", ""surprise"", ""none"", ""fear"", ""fear"", ""fear"", ""sad""]","[""fear"", ""fear"", ""sad"", ""sad"", ""fear"", ""fear"", ""neutral"", ""fear"", ""sad"", ""fear""]",0.5,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-02-02-01,1,fear,2,2,2,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-02-02-02-01.mp4,1ecd3f5f2a73cb6f2dcfdde6f21015066d4315536a27fa6c427f1aa1228df718,fear,negative,"[""calm"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""fear""]","[""sad"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]",0.8,0.9,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-01-02-01,1,fear,1,1,2,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-01-01-02-01.mp4,f01d401947236b28e5422a548f241eba58e589719499785a63b8f67e352b24cc,sad,,"[""sad"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad""]","[""sad"", ""none"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""none"", ""fear""]",0.8,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-01-01-02-01,1,disgust,1,1,2,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-01-01-02-01.mp4,d78f6e79f50dd921fdded5b9bb63bf6f5095ea145a6da967178669bbb75bfa59,disgust,,"[""disgust"", ""angry"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""angry"", ""surprise"", ""happy"", ""disgust"", ""angry"", ""disgust"", ""angry"", ""calm"", ""surprise"", ""disgust""]",0.8,0.3,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-02-02-01,1,disgust,2,2,2,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-02-02-02-01.mp4,b45e48662566e534ef192987540d0c44f143beebc5f3035951e4c1a39b99976e,disgust,,"[""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear""]","[""surprise"", ""disgust"", ""disgust"", ""surprise"", ""disgust"", ""disgust"", ""surprise"", ""surprise"", ""disgust"", ""surprise""]",0.8,0.5,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-01-01-01,1,disgust,2,1,1,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-02-01-01-01.mp4,7446d0c9d86e84ba29900eb7cca97eaee79396fc23dd9125ceca9980eaa0cf7d,disgust,negative,"[""disgust"", ""sad"", ""disgust"", ""sad"", ""disgust"", ""angry"", ""sad"", ""disgust"", ""disgust"", ""disgust""]","[""angry"", ""angry"", ""angry"", ""disgust"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust""]",0.6,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-01-02-01,1,disgust,2,1,2,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-02-01-02-01.mp4,b5452d9ba3c10c2a6875f9786f705d8f7f0be57bfdff03b83ecff72a3e1e72b3,disgust,,"[""sad"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad""]","[""disgust"", ""surprise"", ""disgust"", ""surprise"", ""surprise"", ""disgust"", ""surprise"", ""disgust"", ""surprise"", ""surprise""]",0.7,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-02-02,2,neutral,1,1,2,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-01-02-02.mp4,a000f262e0f4288b4cf7bfa4df3fb2241b024d7c2eaf2e6cd7233f415d363933,neutral,,"[""neutral"", ""neutral"", ""sad"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""neutral"", ""sad"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.6,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-01-02,2,neutral,1,2,1,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-02-01-02.mp4,4e2b9e41baeb70d714b920e32880fe0e515c784790d38a04e8892569743bf1f4,neutral,,"[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""angry"", ""neutral"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral""]",0.8,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-02-02,2,neutral,1,2,2,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-02-02-02.mp4,3e70279555fb95d3e18789a3ac5182510670ecc9942332d0085c5d4b3c5a7b30,neutral,,"[""calm"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]","[""calm"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.8,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-01-02,2,neutral,1,1,1,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-01-01-02.mp4,478adf8c0bf4b51f8a7962c2aea37b34c3b193fd4bfb2fa8ffb0d556d013d335,,,"[""neutral"", ""angry"", ""fear"", ""calm"", ""calm"", ""none"", ""neutral"", ""angry"", ""neutral"", ""neutral""]","[""neutral"", ""disgust"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""neutral""]",0.4,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-02-02-01-02,2,happy,2,2,1,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-02-02-01-02.mp4,8375bf6e6a6683c506217b7f6e1d07cff6b58863aa0d9b9b808c42109a113eba,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""calm""]","[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""happy"", ""happy"", ""happy""]",0.8,0.9,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-02-01-02-02,2,happy,2,1,2,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-02-01-02-02.mp4,69215fc2d04181c5b0bbe3bb23af7be2cc074fea18bd16f5fa530ebe24ae6676,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]",1.0,1.0,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-01-02,2,happy,1,1,1,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-01-01-01-02.mp4,332305902bc52ca0ac87066951de77d4f6d83c5660c3dfb54a05f68bd597cfc8,happy,positive,"[""happy"", ""happy"", ""calm"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""happy"", ""calm"", ""neutral"", ""happy"", ""neutral"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]",0.9,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-02-02-02-02,2,happy,2,2,2,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-02-02-02-02.mp4,1786513f0878b1da0c72808e6bec5ad309b9d39cdb85076552989c14efbccea6,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""happy"", ""happy"", ""happy"", ""neutral"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]",1.0,0.9,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-02-01-01-02,2,sad,2,1,1,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-02-01-01-02.mp4,89183b6f8179955b7967616efeabf38eb5262ee62ac979ad7f96eef63eaf1c24,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""happy"", ""sad"", ""happy"", ""angry"", ""sad"", ""sad""]","[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""disgust"", ""sad"", ""sad"", ""fear""]",0.7,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-02-02-02,2,sad,1,2,2,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-01-02-02-02.mp4,de988e0bc074d1972c5971ba541863cb6a3baef8dc58c57c734c650d11c1840a,sad,negative,"[""sad"", ""angry"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""neutral"", ""angry"", ""neutral""]","[""sad"", ""sad"", ""neutral"", ""neutral"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""calm""]",0.6,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-01-01-02,2,sad,1,1,1,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-01-01-01-02.mp4,e197386b05ba42d27acb95f11352b13b083450e77a3e115fc05e19c5016a0428,sad,,"[""sad"", ""sad"", ""sad"", ""sad"", ""disgust"", ""angry"", ""sad"", ""sad"", ""neutral"", ""angry""]","[""sad"", ""happy"", ""sad"", ""calm"", ""sad"", ""neutral"", ""calm"", ""sad"", ""neutral"", ""fear""]",0.6,0.4,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-02-02-01-02,2,sad,2,2,1,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-02-02-01-02.mp4,66179b9ac37c704c60cc6f11fc17111d808e0034a52f0310ba07a70da778ddf7,sad,negative,"[""sad"", ""sad"", ""sad"", ""neutral"", ""disgust"", ""sad"", ""neutral"", ""sad"", ""sad"", ""fear""]","[""sad"", ""fear"", ""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]",0.6,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-02-02-02,2,angry,2,2,2,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-02-02-02-02.mp4,f5c12f32867d6dad6470766f23c9e1d2af37f9a25a585d32226362dd657c3f90,angry,negative,"[""angry"", ""sad"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry""]",0.9,0.9,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-01-02-02,2,angry,1,1,2,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-01-01-02-02.mp4,276805b31ab8fe70ed8e571624015596b147bb811f5ae9b8c164ed0f14291017,angry,negative,"[""angry"", ""angry"", ""fear"", ""angry"", ""angry"", ""angry"", ""angry"", ""happy"", ""angry"", ""angry""]","[""disgust"", ""disgust"", ""neutral"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.8,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-01-01-02,2,angry,1,1,1,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-01-01-01-02.mp4,b90daf6673eeab714362fda03edd23e818b1d9fd2cfe9e8f3e883911c90160e4,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust"", ""angry"", ""surprise"", ""angry""]","[""disgust"", ""disgust"", ""disgust"", ""neutral"", ""disgust"", ""neutral"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.8,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-01-02-02,2,angry,2,1,2,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-02-01-02-02.mp4,d050ad9c66df3ef1c4882a425334f81afa0eef42aa17329e31d959561846289b,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""none""]",1.0,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-02-02-02,2,fear,1,2,2,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-01-02-02-02.mp4,7c4d87139176e3310c8f434fc7ae586dc925997f42a68d4b4bc2252a4e3c3409,fear,negative,"[""fear"", ""none"", ""fear"", ""fear"", ""sad"", ""fear"", ""disgust"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""fear"", ""surprise"", ""calm""]",0.7,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-01-01-02,2,fear,1,1,1,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-01-01-01-02.mp4,45a86827aedc91b3da7138bc1d4d90d538c08aa5ea8aff42ddcd8c9bb371782f,,negative,"[""fear"", ""sad"", ""surprise"", ""sad"", ""surprise"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear""]","[""neutral"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""none""]",0.5,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-02-01-02,2,fear,2,2,1,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-02-02-01-02.mp4,2b033ea75d7a7d4e4fdbceb805629ed912cf427763570f03857220ecd751621f,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""angry"", ""angry"", ""fear"", ""fear"", ""sad""]","[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""none"", ""fear"", ""fear""]",0.7,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-02-01-02,2,fear,1,2,1,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-01-02-01-02.mp4,67fe7df1ca93a18307a30d8831024149b5db2ea447174baea0086f3a34db28fd,,negative,"[""sad"", ""fear"", ""fear"", ""calm"", ""fear"", ""sad"", ""fear"", ""fear"", ""sad"", ""sad""]","[""fear"", ""fear"", ""calm"", ""fear"", ""sad"", ""fear"", ""sad"", ""fear"", ""sad"", ""fear""]",0.5,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-02-01-02,2,disgust,2,2,1,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-02-02-01-02.mp4,a67bae493a269cc4f4d502c6367d84195d515725fe9592c0425b3cfa7c93a216,disgust,,"[""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust""]","[""disgust"", ""sad"", ""fear"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""neutral"", ""fear""]",0.8,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-02-02-02,2,disgust,2,2,2,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-02-02-02-02.mp4,f84f3857c4804dba83baf443cc3c297c6fccc34321d1385876f0da9b219eb43e,disgust,negative,"[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""disgust"", ""happy"", ""disgust"", ""sad"", ""sad"", ""sad"", ""disgust"", ""disgust"", ""disgust""]",1.0,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-01-02-01-02,2,disgust,1,2,1,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-01-02-01-02.mp4,e3deaa3b7625890add912e9bf3cedd723af27e0e2b57522252cde93b7084c88e,disgust,negative,"[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]",1.0,0.9,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-01-01-02,2,disgust,2,1,1,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-02-01-01-02.mp4,675acffd759049d5f05970fbaffe9a49af1d8f1b4efe3c39dfb9f5fadbca3d49,disgust,negative,"[""sad"", ""disgust"", ""disgust"", ""fear"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear"", ""disgust""]","[""disgust"", ""none"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""none""]",0.7,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-02-03,3,neutral,1,2,2,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-02-02-03.mp4,b54eac143c2f3e2f0189b2f6347baba255e51a4d9f6999265c0a8cf9ccd49454,neutral,,"[""neutral"", ""neutral"", ""sad"", ""neutral"", ""angry"", ""neutral"", ""neutral"", ""sad"", ""sad"", ""neutral""]","[""calm"", ""calm"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.6,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-01-03,3,neutral,1,1,1,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-01-01-03.mp4,5e3a3b31c85974b8397c564740152a9b82dec84b4c220a763d5ce69586d68cf2,,,"[""neutral"", ""calm"", ""angry"", ""happy"", ""happy"", ""sad"", ""neutral"", ""sad"", ""neutral"", ""neutral""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral""]",0.4,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-01-03,3,neutral,1,2,1,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-02-01-03.mp4,47d673b7e0b7b1c0f57bbd7c869a88afb84ef2bde7219ed4332121538b8e7f59,sad,,"[""sad"", ""angry"", ""sad"", ""sad"", ""sad"", ""neutral"", ""calm"", ""angry"", ""sad"", ""sad""]","[""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.6,0.9,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-02-03,3,neutral,1,1,2,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-01-02-03.mp4,4246aef8022b46f6131ded1b2f26d4e1404334f55753742df47fecb0e660e957,,,"[""sad"", ""neutral"", ""sad"", ""none"", ""sad"", ""neutral"", ""sad"", ""sad"", ""neutral"", ""neutral""]","[""neutral"", ""none"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.5,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-02-03,3,happy,1,1,2,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-01-02-03.mp4,fc9a605cd05281dc43f5321ff7081e85b4f5a4edc6f5358476ab6c876c78afb4,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""sad"", ""none"", ""none"", ""sad""]","[""surprise"", ""surprise"", ""surprise"", ""happy"", ""surprise"", ""happy"", ""surprise"", ""surprise"", ""surprise"", ""happy""]",0.6,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-01-03,3,happy,1,1,1,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-01-01-03.mp4,d598e1f0ec0a1c959d39a1a724fd4b711ac3e41fe36aae53c1c0069aca6bb296,,positive,"[""sad"", ""sad"", ""sad"", ""happy"", ""sad"", ""calm"", ""sad"", ""fear"", ""happy"", ""fear""]","[""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""surprise"", ""surprise"", ""happy"", ""fear"", ""happy""]",0.5,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-02-02-03,3,happy,1,2,2,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-02-02-03.mp4,40fb4dfb6bd552f602d57b48f4df703733fa321c30f3688c8c00b75884fb922a,,,"[""happy"", ""happy"", ""happy"", ""sad"", ""sad"", ""neutral"", ""sad"", ""sad"", ""happy"", ""sad""]","[""happy"", ""happy"", ""neutral"", ""calm"", ""none"", ""happy"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.5,0.4,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-02-01-03,3,happy,1,2,1,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-02-01-03.mp4,b11bfbc08b289d7249926b1ceab4be43c3de11be735da16244994fef36f215c4,,positive,"[""happy"", ""sad"", ""calm"", ""happy"", ""sad"", ""happy"", ""happy"", ""happy"", ""neutral"", ""sad""]","[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""happy"", ""neutral"", ""happy""]",0.5,0.8,,,neutral,positive,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-02-02-03,3,sad,1,2,2,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-01-02-02-03.mp4,5c86742bae7a4fef06d8de41d16b06e96df16fa345e2ab042bfdaf9a0b0a0dc2,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""calm"", ""sad"", ""none"", ""calm"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""neutral""]",1.0,0.6,,,sad,negative,False,"```json
+{
+  ""face_emotion"": ""sad"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-02-02-01-03,3,sad,2,2,1,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-02-02-01-03.mp4,08813ef4a3572d8fc05afdbac19015c7435fe1c0f11ff0af5e47e4a6bf746a3d,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad""]","[""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear"", ""sad""]",0.9,0.7,,,sad,negative,False,"```json
+{
+  ""face_emotion"": ""sad"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-02-01-03,3,sad,1,2,1,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-01-02-01-03.mp4,be904c7b4295f4052ac889ff17e0e18799edaa842a32a4321506cda1a643dffd,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad""]","[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""calm"", ""neutral"", ""sad"", ""sad"", ""neutral""]",0.9,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-01-01-03,3,sad,1,1,1,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-01-01-01-03.mp4,0399556e89baf6185084d8ef6fa4b72c270f665534c8a4bb40411816c1eaef1c,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""neutral"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear""]",1.0,0.6,,,sad,negative,False,"```json
+{
+  ""face_emotion"": ""sad"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-01-01-03,3,angry,2,1,1,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-02-01-01-03.mp4,99a18c3f0e7f75144f1a071bb43e444fc8448b12cfe5d78b43685396798d3b48,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-02-01-03,3,angry,1,2,1,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-01-02-01-03.mp4,2cec9145441430f792bd5358d81e9f350faa4f6a3481634854377bcf6538d341,angry,,"[""angry"", ""angry"", ""calm"", ""angry"", ""angry"", ""angry"", ""angry"", ""fear"", ""angry"", ""angry""]","[""disgust"", ""angry"", ""none"", ""disgust"", ""disgust"", ""angry"", ""angry"", ""none"", ""disgust"", ""disgust""]",0.8,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-02-01-03,3,angry,2,2,1,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-02-02-01-03.mp4,957db41a87d2a3e83def5d12b4dc8c1180a0adf6bc907b32d3ec5f070c26568b,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-01-02-03,3,angry,2,1,2,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-02-01-02-03.mp4,f257e691a78ff9bd576bed6d80827cc83d3532d1e3a39361f7b346de4ac6bae7,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-02-02-03,3,fear,2,2,2,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-02-02-02-03.mp4,93cdebec9600e2b1cbbadc8186d965cd108042838f8bde3bf5b4cfb72f15d39c,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad""]","[""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]",0.9,0.9,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-02-02-03,3,fear,1,2,2,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-01-02-02-03.mp4,a5b4bc8a2fcf90fc72bffdf763fb9da002ec985469519a80de773d71250dd4fe,fear,negative,"[""angry"", ""angry"", ""fear"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear"", ""angry""]","[""fear"", ""fear"", ""disgust"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear"", ""fear""]",0.6,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-01-02-03,3,fear,2,1,2,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-02-01-02-03.mp4,8571683dc326af7481e362c975c51f4fd0a82dc68cc73bb6ac4672f63b2a8948,,negative,"[""fear"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear"", ""sad"", ""sad"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]",0.5,0.9,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-02-01-03,3,fear,1,2,1,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-01-02-01-03.mp4,7d5f20012dac45846574e8fab36659fe4f507cefd6e739415b5bfe144f2e1a0b,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""disgust"", ""fear"", ""fear"", ""fear"", ""happy"", ""fear""]",1.0,0.8,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-01-02-02-03,3,disgust,1,2,2,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-01-02-02-03.mp4,465445fe4686c13293f180465f416456494bc1025f78fdf2bfbe2aa4e633e3a7,disgust,,"[""sad"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust""]","[""disgust"", ""calm"", ""disgust"", ""disgust"", ""angry"", ""fear"", ""angry"", ""disgust"", ""fear"", ""fear""]",0.7,0.4,,,sad,negative,False,"```json
+{
+  ""face_emotion"": ""sad"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-01-02-03,3,disgust,2,1,2,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-02-01-02-03.mp4,21ac474296fc70108ab3c4c58e67c5242754dd19fb315b2cdee1cc0f7da21a92,,negative,"[""fear"", ""disgust"", ""disgust"", ""sad"", ""sad"", ""sad"", ""disgust"", ""sad"", ""disgust"", ""disgust""]","[""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""surprise"", ""none"", ""disgust"", ""disgust""]",0.5,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-01-02-01-03,3,disgust,1,2,1,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-01-02-01-03.mp4,c8515bf9607f4676936bcdac3ff2c090ca0bd6bc2a8554fce86f407276bd3059,disgust,negative,"[""disgust"", ""disgust"", ""sad"", ""disgust"", ""angry"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""none"", ""disgust"", ""disgust"", ""happy"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear"", ""happy""]",0.7,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-01-01-03,3,disgust,2,1,1,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-02-01-01-03.mp4,73049c11752ea98ad90f9074c4b317b55850671ee83ce9a34651983140e4d298,disgust,,"[""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""none"", ""none"", ""fear"", ""disgust"", ""surprise"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.9,0.5,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-02-04,4,neutral,1,2,2,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-02-02-04.mp4,ab47d0ac19417db97df43c818048cc158b8df884ec6be61086a243e5d4357d8d,neutral,,"[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""none"", ""neutral"", ""neutral"", ""calm""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""surprise"", ""calm"", ""neutral"", ""neutral""]",0.7,0.7,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-02-04,4,neutral,1,1,2,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-01-02-04.mp4,8929778ba914c1a02940d416559f65054602bb3dc84b45c7bf75fd517c560a89,neutral,,"[""neutral"", ""angry"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""happy"", ""neutral"", ""neutral"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral""]",0.8,0.9,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-01-01-04,4,neutral,1,1,1,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-01-01-04.mp4,8bc5aeb5af32e79c9642e8b9baca9bfb0470e313b0dfbccb5fc5131490d0ee14,,,"[""calm"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""angry"", ""angry"", ""neutral"", ""calm"", ""calm""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""none"", ""calm"", ""neutral"", ""calm"", ""happy""]",0.4,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-01-01-02-01-04,4,neutral,1,2,1,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-02-01-04.mp4,9e83f7088bfd5aa2c4e93d164c036782f4e5d99da0e444b6867a7d563a729e1a,,,"[""calm"", ""neutral"", ""surprise"", ""happy"", ""neutral"", ""happy"", ""neutral"", ""calm"", ""neutral"", ""neutral""]","[""neutral"", ""happy"", ""neutral"", ""neutral"", ""surprise"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""calm""]",0.5,0.5,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-01-04,4,happy,1,1,1,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-01-01-01-04.mp4,a44f981af1607436ad9c2e607ffcb54254527c69a316227c859754d01c215515,happy,,"[""happy"", ""happy"", ""calm"", ""happy"", ""happy"", ""happy"", ""calm"", ""neutral"", ""happy"", ""happy""]","[""angry"", ""neutral"", ""happy"", ""surprise"", ""happy"", ""neutral"", ""calm"", ""happy"", ""neutral"", ""calm""]",0.7,0.3,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-02-01-02-04,4,happy,2,1,2,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-02-01-02-04.mp4,d4d29fa5b8ccf8ab07aee34712af077be3a80a3535e140cf76369d65bac785ee,happy,,"[""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""happy"", ""happy"", ""surprise"", ""happy"", ""surprise""]","[""angry"", ""happy"", ""happy"", ""surprise"", ""none"", ""happy"", ""happy"", ""surprise"", ""surprise"", ""happy""]",0.7,0.5,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-02-01-04,4,happy,1,2,1,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-01-02-01-04.mp4,6e395c4e891509b9b0ced5909c78654306e8d200b7267ecaa5513d07c4e4569b,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""sad"", ""happy"", ""none"", ""none"", ""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""surprise""]",1.0,0.5,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-03-01-01-02-04,4,happy,1,1,2,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-01-01-02-04.mp4,7731c1cb1febc0df6ee4661d82cda9f89155d290040fcfc22660b67705ac8aef,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""neutral"", ""happy"", ""happy"", ""happy"", ""happy"", ""none"", ""happy"", ""happy"", ""happy"", ""happy""]",1.0,0.8,,,happy,positive,False,"```json
+{
+  ""face_emotion"": ""happy"",
+  ""voice_valence"": ""positive""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-02-01-04,4,sad,1,2,1,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-01-02-01-04.mp4,68bb1a95e1fc4260e062c1e11d1bebe918e3beb3353aa85ac8df95373b441a2e,,,"[""angry"", ""angry"", ""angry"", ""sad"", ""fear"", ""angry"", ""sad"", ""sad"", ""sad"", ""sad""]","[""disgust"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""neutral"", ""disgust"", ""fear"", ""fear""]",0.5,0.5,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-02-01-02-04,4,sad,2,1,2,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-02-01-02-04.mp4,fa6da52b72daefd89b34624c95c651ea3d34a790dca3a2671589cd5d10797a5c,sad,,"[""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""none"", ""angry"", ""sad"", ""sad"", ""fear"", ""sad"", ""angry"", ""fear"", ""fear""]",0.9,0.4,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-01-01-01-04,4,sad,1,1,1,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-01-01-01-04.mp4,62bef041e9c702da1078b9eee090f25266b8ef81214dbef1b9d0b5fa14fbc8b3,,,"[""none"", ""none"", ""neutral"", ""angry"", ""angry"", ""sad"", ""angry"", ""none"", ""angry"", ""angry""]","[""sad"", ""neutral"", ""neutral"", ""sad"", ""neutral"", ""sad"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.5,0.6,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-04-02-01-01-04,4,sad,2,1,1,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-02-01-01-04.mp4,bd556251b3be9f1260e843484a822575b4570dcf46a4346998a6a8b6848af138,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""angry"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear"", ""sad"", ""fear"", ""sad""]",1.0,0.6,,,sad,negative,False,"```json
+{
+  ""face_emotion"": ""sad"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-01-02-04,4,angry,1,1,2,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-01-01-02-04.mp4,d480ae8c7359b673e820440e319f4e8cdcf8cc2d239373d9f84fa4ed8ab52dff,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""disgust"", ""angry"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-02-02-04,4,angry,1,2,2,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-01-02-02-04.mp4,6ad11fc8ef1a5aac1ebb8544d9920d1d609bf1db36c4558584e6d811c13fe861,angry,,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry""]","[""angry"", ""none"", ""disgust"", ""angry"", ""neutral"", ""angry"", ""neutral"", ""disgust"", ""angry"", ""disgust""]",0.9,0.4,,,neutral,,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""neutral""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-02-01-02-04,4,angry,2,1,2,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-02-01-02-04.mp4,d92675c4195f183703b9cc5706d29d7268e0baed1e80b2c83ed5f519458173bf,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-05-01-01-01-04,4,angry,1,1,1,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-01-01-01-04.mp4,8bd90499ffb6125c209c162340c272a970bcb3b92b40fda8f57279485bc337da,angry,,"[""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""calm"", ""angry"", ""disgust""]","[""disgust"", ""none"", ""angry"", ""angry"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.7,0.5,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-01-02-04,4,fear,1,1,2,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-01-01-02-04.mp4,c9cb30db3b2e8503d72ced95fe5129653f28f86eba431f015ccec748b56feaaf,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear""]",1.0,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-02-01-04,4,fear,2,2,1,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-02-02-01-04.mp4,70256005d06056fc8e7ef6986ce62ed116059c1e9a36b529ae77ec202dbf51ad,fear,,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear""]","[""surprise"", ""fear"", ""fear"", ""angry"", ""angry"", ""fear"", ""surprise"", ""surprise"", ""fear"", ""happy""]",0.9,0.4,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-01-02-01-04,4,fear,1,2,1,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-01-02-01-04.mp4,cd9c02291ea4d9d49ed40d131c57f30545495e79c40257417b8e5e512faa449a,fear,negative,"[""fear"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""happy"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear"", ""surprise"", ""fear"", ""surprise""]",0.9,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-06-02-01-01-04,4,fear,2,1,1,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-02-01-01-04.mp4,ef2fc6d6dc64803834035c650c50b2d987b20ffa46d35d44d333ac94a91a3492,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear"", ""fear"", ""surprise"", ""fear""]",1.0,0.8,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-01-01-02-04,4,disgust,1,1,2,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-01-01-02-04.mp4,acce81cf80ce2bf9bad0d75a4e9672d65169fdcad6b935db07797753503fbe9f,disgust,negative,"[""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""sad"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""none"", ""none"", ""disgust""]",0.9,0.6,,,angry,negative,False,"```json
+{
+  ""face_emotion"": ""angry"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-01-01-01-04,4,disgust,1,1,1,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-01-01-01-04.mp4,a5783210f014b6ba66f5ef569a0717717cd4695c453b791c6cac0d00a4c5ec6f,disgust,negative,"[""sad"", ""disgust"", ""disgust"", ""none"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear""]","[""angry"", ""disgust"", ""neutral"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]",0.6,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-02-02-04,4,disgust,2,2,2,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-02-02-02-04.mp4,34e4be956d48d3c4d506a941d5dc05258c0c6d50353b1dbb400979a0c787f71c,disgust,negative,"[""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""angry"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""sad""]",0.9,0.6,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,base_av,01-01-07-02-01-01-04,4,disgust,2,1,1,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-02-01-01-04.mp4,9355dd269e2311b9c9dd9122096835aad79d7135c2e39021552a55970568507c,disgust,negative,"[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""none"", ""angry""]",1.0,0.7,,,neutral,negative,False,"```json
+{
+  ""face_emotion"": ""neutral"",
+  ""voice_valence"": ""negative""
+}
+```",Expecting value: line 1 column 1 (char 0)
+RAVDESS,av,01-01-01-01-01-02-01,1,neutral,1,1,2,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-01-02-01.mp4,7685cc3f4c3f46f37fb6fac3545f7836823613975005cd19866f28950b860490,neutral,,"[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""calm""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral""]",0.7,0.7,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-01-01,1,neutral,1,2,1,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-02-01-01.mp4,19de8e741e52a04ad1ca887259727e91035366bbb02d382af71a2de495a2b2c0,neutral,,"[""calm"", ""none"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""sad""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""calm"", ""none"", ""neutral"", ""neutral"", ""calm""]",0.6,0.5,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-01-01,1,neutral,1,1,1,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-01-01-01.mp4,e4f25a8061367784e4272a2963a653557a4f58bcbc9b5272ae329066bf84d160,,,"[""calm"", ""calm"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.6,0.8,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-02-01,1,neutral,1,2,2,neutral,,Video_Speech_Actor_01.zip,Actor_01/01-01-01-01-02-02-01.mp4,1c6c40b797bb82d157bb4fb41be5a627f419c4f8b536a8a8b5b34d97e2424599,neutral,,"[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""calm""]","[""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.6,0.9,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-01-01-01,1,happy,1,1,1,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-01-01-01-01.mp4,3773482b1c7e19cf26cc6c66383b6c6e54976d88f1a6c260f0a87179930c869a,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""happy""]","[""neutral"", ""surprise"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""calm"", ""sad""]",0.9,0.5,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-01-02-01,1,happy,1,1,2,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-01-01-02-01.mp4,aeeedbc8c7b73521d41a994b76f84db87f82e0821b418e8ddcada84c28db0909,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""happy""]","[""calm"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""calm""]",0.9,0.6,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-02-01-02-01,1,happy,2,1,2,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-02-01-02-01.mp4,d1bd583f6d0240f8cca6bbc9cb650d1ccaad38bc034810063a0cedc1953b8fb4,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""calm"", ""neutral"", ""surprise"", ""happy"", ""neutral"", ""neutral"", ""fear"", ""neutral"", ""surprise"", ""happy""]",1.0,0.4,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-02-02-01,1,happy,1,2,2,happy,positive,Video_Speech_Actor_01.zip,Actor_01/01-01-03-01-02-02-01.mp4,fcbe314375d54572bd98881857141e6e6265671e643ae574ef7abeadf09846ab,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""sad"", ""happy"", ""happy"", ""neutral""]","[""sad"", ""neutral"", ""neutral"", ""angry"", ""neutral"", ""neutral"", ""calm"", ""surprise"", ""neutral"", ""neutral""]",0.8,0.6,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-02-02-01-01,1,sad,2,2,1,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-02-02-01-01.mp4,ec99fc416e222c2125f5f8a0af889e3b90d4416708b87d7d93338cdb5948551d,sad,,"[""sad"", ""sad"", ""none"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""sad"", ""neutral"", ""sad"", ""neutral"", ""neutral""]",0.9,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-01-01-01,1,sad,1,1,1,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-01-01-01-01.mp4,dd868fd040e4173457d836d8d2254d82454d0576322161725ad89b9b74deb813,sad,,"[""angry"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""angry"", ""sad"", ""fear"", ""sad""]","[""neutral"", ""calm"", ""sad"", ""calm"", ""calm"", ""fear"", ""fear"", ""fear"", ""surprise"", ""none""]",0.7,0.3,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-01-02-01,1,sad,1,1,2,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-01-01-02-01.mp4,9baa4bf867c77119a549ccba094a5de5b3efa8714aa03cff15524aad293bb988,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""none"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""calm"", ""neutral"", ""sad"", ""calm"", ""sad"", ""sad"", ""sad"", ""disgust"", ""sad""]",0.9,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-02-02-01,1,sad,1,2,2,sad,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-04-01-02-02-01.mp4,5cdf9ea9a876155b902f2480c490840c616c13765bab5a5c380304787b1f3b0e,,,"[""sad"", ""sad"", ""fear"", ""sad"", ""fear"", ""calm"", ""sad"", ""calm"", ""neutral"", ""sad""]","[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral""]",0.5,0.8,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-01-01-01,1,angry,2,1,1,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-02-01-01-01.mp4,1411ce319d91004011b81e97319fe26cd8360ed77c3a5535418fcacca6f7a7fd,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""surprise"", ""angry""]","[""angry"", ""fear"", ""angry"", ""angry"", ""angry"", ""angry"", ""fear"", ""angry"", ""angry"", ""angry""]",0.9,0.8,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-02-01-01,1,angry,1,2,1,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-01-02-01-01.mp4,03b1a80d8824ebd0256299f9e3bba03c567c640d598e93c16f2266638c517a41,,,"[""disgust"", ""fear"", ""fear"", ""angry"", ""neutral"", ""calm"", ""neutral"", ""angry"", ""neutral"", ""angry""]","[""calm"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""calm"", ""surprise""]",0.3,0.5,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-01-02-01,1,angry,1,1,2,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-01-01-02-01.mp4,47f86a3767f9d690f56923b447e12c25e58d2c2e013a6f027771f2e81a0beb61,angry,,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""surprise"", ""angry"", ""none"", ""happy"", ""disgust"", ""surprise"", ""angry"", ""disgust"", ""neutral"", ""disgust""]",1.0,0.3,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-01-02-01,1,angry,2,1,2,angry,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-05-02-01-02-01.mp4,64915058f8c633e0f5d799ff65a795b29ea257a27475345d11ef7b193ee512ab,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""disgust"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""sad"", ""angry""]",1.0,0.7,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-02-01-01,1,fear,2,2,1,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-02-02-01-01.mp4,dada45ee4f7656bdc305a9a7a1c60f3005c5b2b3d896d2653c5eda8075849c18,,negative,"[""angry"", ""fear"", ""angry"", ""angry"", ""fear"", ""angry"", ""fear"", ""none"", ""fear"", ""fear""]","[""fear"", ""fear"", ""disgust"", ""sad"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear""]",0.5,0.7,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-02-02-01,1,fear,1,2,2,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-01-02-02-01.mp4,7ba657cc30a79fe500854aa0ee4c68d49bcce1d23dfe58967f03739a52949ecb,,negative,"[""fear"", ""angry"", ""surprise"", ""fear"", ""surprise"", ""none"", ""fear"", ""fear"", ""fear"", ""sad""]","[""fear"", ""fear"", ""sad"", ""sad"", ""fear"", ""fear"", ""neutral"", ""fear"", ""sad"", ""fear""]",0.5,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-02-02-01,1,fear,2,2,2,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-02-02-02-01.mp4,1ecd3f5f2a73cb6f2dcfdde6f21015066d4315536a27fa6c427f1aa1228df718,fear,negative,"[""calm"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""fear""]","[""sad"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]",0.8,0.9,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-01-02-01,1,fear,1,1,2,fear,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-06-01-01-02-01.mp4,f01d401947236b28e5422a548f241eba58e589719499785a63b8f67e352b24cc,sad,,"[""sad"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad""]","[""sad"", ""none"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""none"", ""fear""]",0.8,0.5,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-01-01-02-01,1,disgust,1,1,2,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-01-01-02-01.mp4,d78f6e79f50dd921fdded5b9bb63bf6f5095ea145a6da967178669bbb75bfa59,disgust,,"[""disgust"", ""angry"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""angry"", ""surprise"", ""happy"", ""disgust"", ""angry"", ""disgust"", ""angry"", ""calm"", ""surprise"", ""disgust""]",0.8,0.3,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-02-02-01,1,disgust,2,2,2,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-02-02-02-01.mp4,b45e48662566e534ef192987540d0c44f143beebc5f3035951e4c1a39b99976e,disgust,,"[""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear""]","[""surprise"", ""disgust"", ""disgust"", ""surprise"", ""disgust"", ""disgust"", ""surprise"", ""surprise"", ""disgust"", ""surprise""]",0.8,0.5,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-01-01-01,1,disgust,2,1,1,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-02-01-01-01.mp4,7446d0c9d86e84ba29900eb7cca97eaee79396fc23dd9125ceca9980eaa0cf7d,disgust,negative,"[""disgust"", ""sad"", ""disgust"", ""sad"", ""disgust"", ""angry"", ""sad"", ""disgust"", ""disgust"", ""disgust""]","[""angry"", ""angry"", ""angry"", ""disgust"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust""]",0.6,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-01-02-01,1,disgust,2,1,2,disgust,negative,Video_Speech_Actor_01.zip,Actor_01/01-01-07-02-01-02-01.mp4,b5452d9ba3c10c2a6875f9786f705d8f7f0be57bfdff03b83ecff72a3e1e72b3,disgust,,"[""sad"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad""]","[""disgust"", ""surprise"", ""disgust"", ""surprise"", ""surprise"", ""disgust"", ""surprise"", ""disgust"", ""surprise"", ""surprise""]",0.7,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-02-02,2,neutral,1,1,2,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-01-02-02.mp4,a000f262e0f4288b4cf7bfa4df3fb2241b024d7c2eaf2e6cd7233f415d363933,neutral,,"[""neutral"", ""neutral"", ""sad"", ""neutral"", ""calm"", ""calm"", ""neutral"", ""neutral"", ""sad"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.6,0.8,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-01-02,2,neutral,1,2,1,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-02-01-02.mp4,4e2b9e41baeb70d714b920e32880fe0e515c784790d38a04e8892569743bf1f4,neutral,,"[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""angry"", ""neutral"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral""]",0.8,0.8,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-02-02,2,neutral,1,2,2,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-02-02-02.mp4,3e70279555fb95d3e18789a3ac5182510670ecc9942332d0085c5d4b3c5a7b30,neutral,,"[""calm"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]","[""calm"", ""calm"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.8,0.7,neutral,negative,neutral,negative,True,"{""face_emotion"":""neutral"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-01-02,2,neutral,1,1,1,neutral,,Video_Speech_Actor_02.zip,Actor_02/01-01-01-01-01-01-02.mp4,478adf8c0bf4b51f8a7962c2aea37b34c3b193fd4bfb2fa8ffb0d556d013d335,,,"[""neutral"", ""angry"", ""fear"", ""calm"", ""calm"", ""none"", ""neutral"", ""angry"", ""neutral"", ""neutral""]","[""neutral"", ""disgust"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""calm"", ""neutral""]",0.4,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-02-02-01-02,2,happy,2,2,1,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-02-02-01-02.mp4,8375bf6e6a6683c506217b7f6e1d07cff6b58863aa0d9b9b808c42109a113eba,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""calm""]","[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""happy"", ""happy"", ""happy""]",0.8,0.9,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-03-02-01-02-02,2,happy,2,1,2,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-02-01-02-02.mp4,69215fc2d04181c5b0bbe3bb23af7be2cc074fea18bd16f5fa530ebe24ae6676,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]",1.0,1.0,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-03-01-01-01-02,2,happy,1,1,1,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-01-01-01-02.mp4,332305902bc52ca0ac87066951de77d4f6d83c5660c3dfb54a05f68bd597cfc8,happy,positive,"[""happy"", ""happy"", ""calm"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""happy"", ""calm"", ""neutral"", ""happy"", ""neutral"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]",0.9,0.7,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-03-02-02-02-02,2,happy,2,2,2,happy,positive,Video_Speech_Actor_02.zip,Actor_02/01-01-03-02-02-02-02.mp4,1786513f0878b1da0c72808e6bec5ad309b9d39cdb85076552989c14efbccea6,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""happy"", ""happy"", ""happy"", ""neutral"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]",1.0,0.9,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-04-02-01-01-02,2,sad,2,1,1,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-02-01-01-02.mp4,89183b6f8179955b7967616efeabf38eb5262ee62ac979ad7f96eef63eaf1c24,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""happy"", ""sad"", ""happy"", ""angry"", ""sad"", ""sad""]","[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""disgust"", ""sad"", ""sad"", ""fear""]",0.7,0.8,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-02-02-02,2,sad,1,2,2,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-01-02-02-02.mp4,de988e0bc074d1972c5971ba541863cb6a3baef8dc58c57c734c650d11c1840a,sad,negative,"[""sad"", ""angry"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""neutral"", ""angry"", ""neutral""]","[""sad"", ""sad"", ""neutral"", ""neutral"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""calm""]",0.6,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-01-01-02,2,sad,1,1,1,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-01-01-01-02.mp4,e197386b05ba42d27acb95f11352b13b083450e77a3e115fc05e19c5016a0428,sad,,"[""sad"", ""sad"", ""sad"", ""sad"", ""disgust"", ""angry"", ""sad"", ""sad"", ""neutral"", ""angry""]","[""sad"", ""happy"", ""sad"", ""calm"", ""sad"", ""neutral"", ""calm"", ""sad"", ""neutral"", ""fear""]",0.6,0.4,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-02-02-01-02,2,sad,2,2,1,sad,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-04-02-02-01-02.mp4,66179b9ac37c704c60cc6f11fc17111d808e0034a52f0310ba07a70da778ddf7,sad,negative,"[""sad"", ""sad"", ""sad"", ""neutral"", ""disgust"", ""sad"", ""neutral"", ""sad"", ""sad"", ""fear""]","[""sad"", ""fear"", ""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]",0.6,0.8,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-02-02-02,2,angry,2,2,2,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-02-02-02-02.mp4,f5c12f32867d6dad6470766f23c9e1d2af37f9a25a585d32226362dd657c3f90,angry,negative,"[""angry"", ""sad"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry""]",0.9,0.9,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-01-02-02,2,angry,1,1,2,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-01-01-02-02.mp4,276805b31ab8fe70ed8e571624015596b147bb811f5ae9b8c164ed0f14291017,angry,negative,"[""angry"", ""angry"", ""fear"", ""angry"", ""angry"", ""angry"", ""angry"", ""happy"", ""angry"", ""angry""]","[""disgust"", ""disgust"", ""neutral"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.8,0.7,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-01-01-02,2,angry,1,1,1,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-01-01-01-02.mp4,b90daf6673eeab714362fda03edd23e818b1d9fd2cfe9e8f3e883911c90160e4,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust"", ""angry"", ""surprise"", ""angry""]","[""disgust"", ""disgust"", ""disgust"", ""neutral"", ""disgust"", ""neutral"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.8,0.7,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-01-02-02,2,angry,2,1,2,angry,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-05-02-01-02-02.mp4,d050ad9c66df3ef1c4882a425334f81afa0eef42aa17329e31d959561846289b,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""none""]",1.0,0.8,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-02-02-02,2,fear,1,2,2,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-01-02-02-02.mp4,7c4d87139176e3310c8f434fc7ae586dc925997f42a68d4b4bc2252a4e3c3409,fear,negative,"[""fear"", ""none"", ""fear"", ""fear"", ""sad"", ""fear"", ""disgust"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""fear"", ""surprise"", ""calm""]",0.7,0.7,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-01-01-02,2,fear,1,1,1,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-01-01-01-02.mp4,45a86827aedc91b3da7138bc1d4d90d538c08aa5ea8aff42ddcd8c9bb371782f,,negative,"[""fear"", ""sad"", ""surprise"", ""sad"", ""surprise"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear""]","[""neutral"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""none""]",0.5,0.7,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-02-01-02,2,fear,2,2,1,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-02-02-01-02.mp4,2b033ea75d7a7d4e4fdbceb805629ed912cf427763570f03857220ecd751621f,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""angry"", ""angry"", ""fear"", ""fear"", ""sad""]","[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""none"", ""fear"", ""fear""]",0.7,0.8,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-02-01-02,2,fear,1,2,1,fear,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-06-01-02-01-02.mp4,67fe7df1ca93a18307a30d8831024149b5db2ea447174baea0086f3a34db28fd,,negative,"[""sad"", ""fear"", ""fear"", ""calm"", ""fear"", ""sad"", ""fear"", ""fear"", ""sad"", ""sad""]","[""fear"", ""fear"", ""calm"", ""fear"", ""sad"", ""fear"", ""sad"", ""fear"", ""sad"", ""fear""]",0.5,0.6,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-02-01-02,2,disgust,2,2,1,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-02-02-01-02.mp4,a67bae493a269cc4f4d502c6367d84195d515725fe9592c0425b3cfa7c93a216,disgust,,"[""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust""]","[""disgust"", ""sad"", ""fear"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""neutral"", ""fear""]",0.8,0.5,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-02-02-02,2,disgust,2,2,2,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-02-02-02-02.mp4,f84f3857c4804dba83baf443cc3c297c6fccc34321d1385876f0da9b219eb43e,disgust,negative,"[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""disgust"", ""happy"", ""disgust"", ""sad"", ""sad"", ""sad"", ""disgust"", ""disgust"", ""disgust""]",1.0,0.6,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-01-02-01-02,2,disgust,1,2,1,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-01-02-01-02.mp4,e3deaa3b7625890add912e9bf3cedd723af27e0e2b57522252cde93b7084c88e,disgust,negative,"[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]",1.0,0.9,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-01-01-02,2,disgust,2,1,1,disgust,negative,Video_Speech_Actor_02.zip,Actor_02/01-01-07-02-01-01-02.mp4,675acffd759049d5f05970fbaffe9a49af1d8f1b4efe3c39dfb9f5fadbca3d49,disgust,negative,"[""sad"", ""disgust"", ""disgust"", ""fear"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear"", ""disgust""]","[""disgust"", ""none"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""none""]",0.7,0.7,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-02-03,3,neutral,1,2,2,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-02-02-03.mp4,b54eac143c2f3e2f0189b2f6347baba255e51a4d9f6999265c0a8cf9ccd49454,neutral,,"[""neutral"", ""neutral"", ""sad"", ""neutral"", ""angry"", ""neutral"", ""neutral"", ""sad"", ""sad"", ""neutral""]","[""calm"", ""calm"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.6,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-01-03,3,neutral,1,1,1,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-01-01-03.mp4,5e3a3b31c85974b8397c564740152a9b82dec84b4c220a763d5ce69586d68cf2,,,"[""neutral"", ""calm"", ""angry"", ""happy"", ""happy"", ""sad"", ""neutral"", ""sad"", ""neutral"", ""neutral""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral""]",0.4,0.8,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-01-03,3,neutral,1,2,1,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-02-01-03.mp4,47d673b7e0b7b1c0f57bbd7c869a88afb84ef2bde7219ed4332121538b8e7f59,sad,,"[""sad"", ""angry"", ""sad"", ""sad"", ""sad"", ""neutral"", ""calm"", ""angry"", ""sad"", ""sad""]","[""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.6,0.9,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-02-03,3,neutral,1,1,2,neutral,,Video_Speech_Actor_03.zip,Actor_03/01-01-01-01-01-02-03.mp4,4246aef8022b46f6131ded1b2f26d4e1404334f55753742df47fecb0e660e957,,,"[""sad"", ""neutral"", ""sad"", ""none"", ""sad"", ""neutral"", ""sad"", ""sad"", ""neutral"", ""neutral""]","[""neutral"", ""none"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral""]",0.5,0.8,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-01-02-03,3,happy,1,1,2,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-01-02-03.mp4,fc9a605cd05281dc43f5321ff7081e85b4f5a4edc6f5358476ab6c876c78afb4,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""sad"", ""none"", ""none"", ""sad""]","[""surprise"", ""surprise"", ""surprise"", ""happy"", ""surprise"", ""happy"", ""surprise"", ""surprise"", ""surprise"", ""happy""]",0.6,0.7,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-01-01-03,3,happy,1,1,1,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-01-01-03.mp4,d598e1f0ec0a1c959d39a1a724fd4b711ac3e41fe36aae53c1c0069aca6bb296,,positive,"[""sad"", ""sad"", ""sad"", ""happy"", ""sad"", ""calm"", ""sad"", ""fear"", ""happy"", ""fear""]","[""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""surprise"", ""surprise"", ""happy"", ""fear"", ""happy""]",0.5,0.6,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-02-02-03,3,happy,1,2,2,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-02-02-03.mp4,40fb4dfb6bd552f602d57b48f4df703733fa321c30f3688c8c00b75884fb922a,,,"[""happy"", ""happy"", ""happy"", ""sad"", ""sad"", ""neutral"", ""sad"", ""sad"", ""happy"", ""sad""]","[""happy"", ""happy"", ""neutral"", ""calm"", ""none"", ""happy"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.5,0.4,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-03-01-02-01-03,3,happy,1,2,1,happy,positive,Video_Speech_Actor_03.zip,Actor_03/01-01-03-01-02-01-03.mp4,b11bfbc08b289d7249926b1ceab4be43c3de11be735da16244994fef36f215c4,,positive,"[""happy"", ""sad"", ""calm"", ""happy"", ""sad"", ""happy"", ""happy"", ""happy"", ""neutral"", ""sad""]","[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""calm"", ""happy"", ""neutral"", ""happy""]",0.5,0.8,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-02-02-03,3,sad,1,2,2,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-01-02-02-03.mp4,5c86742bae7a4fef06d8de41d16b06e96df16fa345e2ab042bfdaf9a0b0a0dc2,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""calm"", ""sad"", ""none"", ""calm"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""neutral""]",1.0,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-02-02-01-03,3,sad,2,2,1,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-02-02-01-03.mp4,08813ef4a3572d8fc05afdbac19015c7435fe1c0f11ff0af5e47e4a6bf746a3d,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad""]","[""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear"", ""sad""]",0.9,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-02-01-03,3,sad,1,2,1,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-01-02-01-03.mp4,be904c7b4295f4052ac889ff17e0e18799edaa842a32a4321506cda1a643dffd,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""sad"", ""sad""]","[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""calm"", ""neutral"", ""sad"", ""sad"", ""neutral""]",0.9,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-01-01-03,3,sad,1,1,1,sad,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-04-01-01-01-03.mp4,0399556e89baf6185084d8ef6fa4b72c270f665534c8a4bb40411816c1eaef1c,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""neutral"", ""sad"", ""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear""]",1.0,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-01-01-03,3,angry,2,1,1,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-02-01-01-03.mp4,99a18c3f0e7f75144f1a071bb43e444fc8448b12cfe5d78b43685396798d3b48,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-02-01-03,3,angry,1,2,1,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-01-02-01-03.mp4,2cec9145441430f792bd5358d81e9f350faa4f6a3481634854377bcf6538d341,angry,,"[""angry"", ""angry"", ""calm"", ""angry"", ""angry"", ""angry"", ""angry"", ""fear"", ""angry"", ""angry""]","[""disgust"", ""angry"", ""none"", ""disgust"", ""disgust"", ""angry"", ""angry"", ""none"", ""disgust"", ""disgust""]",0.8,0.5,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-02-01-03,3,angry,2,2,1,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-02-02-01-03.mp4,957db41a87d2a3e83def5d12b4dc8c1180a0adf6bc907b32d3ec5f070c26568b,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-01-02-03,3,angry,2,1,2,angry,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-05-02-01-02-03.mp4,f257e691a78ff9bd576bed6d80827cc83d3532d1e3a39361f7b346de4ac6bae7,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-02-02-03,3,fear,2,2,2,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-02-02-02-03.mp4,93cdebec9600e2b1cbbadc8186d965cd108042838f8bde3bf5b4cfb72f15d39c,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""sad""]","[""fear"", ""fear"", ""fear"", ""sad"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]",0.9,0.9,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-02-02-03,3,fear,1,2,2,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-01-02-02-03.mp4,a5b4bc8a2fcf90fc72bffdf763fb9da002ec985469519a80de773d71250dd4fe,fear,negative,"[""angry"", ""angry"", ""fear"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear"", ""angry""]","[""fear"", ""fear"", ""disgust"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear"", ""fear""]",0.6,0.8,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-01-02-03,3,fear,2,1,2,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-02-01-02-03.mp4,8571683dc326af7481e362c975c51f4fd0a82dc68cc73bb6ac4672f63b2a8948,,negative,"[""fear"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear"", ""sad"", ""sad"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]",0.5,0.9,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-02-01-03,3,fear,1,2,1,fear,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-06-01-02-01-03.mp4,7d5f20012dac45846574e8fab36659fe4f507cefd6e739415b5bfe144f2e1a0b,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""disgust"", ""fear"", ""fear"", ""fear"", ""happy"", ""fear""]",1.0,0.8,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-01-02-02-03,3,disgust,1,2,2,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-01-02-02-03.mp4,465445fe4686c13293f180465f416456494bc1025f78fdf2bfbe2aa4e633e3a7,disgust,,"[""sad"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""sad"", ""disgust""]","[""disgust"", ""calm"", ""disgust"", ""disgust"", ""angry"", ""fear"", ""angry"", ""disgust"", ""fear"", ""fear""]",0.7,0.4,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-01-02-03,3,disgust,2,1,2,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-02-01-02-03.mp4,21ac474296fc70108ab3c4c58e67c5242754dd19fb315b2cdee1cc0f7da21a92,,negative,"[""fear"", ""disgust"", ""disgust"", ""sad"", ""sad"", ""sad"", ""disgust"", ""sad"", ""disgust"", ""disgust""]","[""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""surprise"", ""none"", ""disgust"", ""disgust""]",0.5,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-01-02-01-03,3,disgust,1,2,1,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-01-02-01-03.mp4,c8515bf9607f4676936bcdac3ff2c090ca0bd6bc2a8554fce86f407276bd3059,disgust,negative,"[""disgust"", ""disgust"", ""sad"", ""disgust"", ""angry"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""none"", ""disgust"", ""disgust"", ""happy"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear"", ""happy""]",0.7,0.6,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-01-01-03,3,disgust,2,1,1,disgust,negative,Video_Speech_Actor_03.zip,Actor_03/01-01-07-02-01-01-03.mp4,73049c11752ea98ad90f9074c4b317b55850671ee83ce9a34651983140e4d298,disgust,,"[""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""none"", ""none"", ""fear"", ""disgust"", ""surprise"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.9,0.5,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-02-04,4,neutral,1,2,2,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-02-02-04.mp4,ab47d0ac19417db97df43c818048cc158b8df884ec6be61086a243e5d4357d8d,neutral,,"[""neutral"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""none"", ""neutral"", ""neutral"", ""calm""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral"", ""surprise"", ""calm"", ""neutral"", ""neutral""]",0.7,0.7,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-02-04,4,neutral,1,1,2,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-01-02-04.mp4,8929778ba914c1a02940d416559f65054602bb3dc84b45c7bf75fd517c560a89,neutral,,"[""neutral"", ""angry"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""happy"", ""neutral"", ""neutral"", ""neutral""]","[""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""neutral"", ""calm"", ""neutral""]",0.8,0.9,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-01-01-04,4,neutral,1,1,1,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-01-01-04.mp4,8bc5aeb5af32e79c9642e8b9baca9bfb0470e313b0dfbccb5fc5131490d0ee14,,,"[""calm"", ""calm"", ""neutral"", ""neutral"", ""neutral"", ""angry"", ""angry"", ""neutral"", ""calm"", ""calm""]","[""neutral"", ""neutral"", ""calm"", ""neutral"", ""neutral"", ""none"", ""calm"", ""neutral"", ""calm"", ""happy""]",0.4,0.5,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-01-01-02-01-04,4,neutral,1,2,1,neutral,,Video_Speech_Actor_04.zip,Actor_04/01-01-01-01-02-01-04.mp4,9e83f7088bfd5aa2c4e93d164c036782f4e5d99da0e444b6867a7d563a729e1a,,,"[""calm"", ""neutral"", ""surprise"", ""happy"", ""neutral"", ""happy"", ""neutral"", ""calm"", ""neutral"", ""neutral""]","[""neutral"", ""happy"", ""neutral"", ""neutral"", ""surprise"", ""neutral"", ""calm"", ""neutral"", ""calm"", ""calm""]",0.5,0.5,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-01-01-04,4,happy,1,1,1,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-01-01-01-04.mp4,a44f981af1607436ad9c2e607ffcb54254527c69a316227c859754d01c215515,happy,,"[""happy"", ""happy"", ""calm"", ""happy"", ""happy"", ""happy"", ""calm"", ""neutral"", ""happy"", ""happy""]","[""angry"", ""neutral"", ""happy"", ""surprise"", ""happy"", ""neutral"", ""calm"", ""happy"", ""neutral"", ""calm""]",0.7,0.3,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-03-02-01-02-04,4,happy,2,1,2,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-02-01-02-04.mp4,d4d29fa5b8ccf8ab07aee34712af077be3a80a3535e140cf76369d65bac785ee,happy,,"[""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""happy"", ""happy"", ""surprise"", ""happy"", ""surprise""]","[""angry"", ""happy"", ""happy"", ""surprise"", ""none"", ""happy"", ""happy"", ""surprise"", ""surprise"", ""happy""]",0.7,0.5,happy,negative,happy,negative,True,"{""face_emotion"":""happy"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-03-01-02-01-04,4,happy,1,2,1,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-01-02-01-04.mp4,6e395c4e891509b9b0ced5909c78654306e8d200b7267ecaa5513d07c4e4569b,happy,,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""sad"", ""happy"", ""none"", ""none"", ""happy"", ""happy"", ""surprise"", ""happy"", ""happy"", ""surprise""]",1.0,0.5,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-03-01-01-02-04,4,happy,1,1,2,happy,positive,Video_Speech_Actor_04.zip,Actor_04/01-01-03-01-01-02-04.mp4,7731c1cb1febc0df6ee4661d82cda9f89155d290040fcfc22660b67705ac8aef,happy,positive,"[""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy"", ""happy""]","[""neutral"", ""happy"", ""happy"", ""happy"", ""happy"", ""none"", ""happy"", ""happy"", ""happy"", ""happy""]",1.0,0.8,happy,positive,happy,positive,True,"{""face_emotion"":""happy"",""voice_valence"":""positive""}",
+RAVDESS,av,01-01-04-01-02-01-04,4,sad,1,2,1,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-01-02-01-04.mp4,68bb1a95e1fc4260e062c1e11d1bebe918e3beb3353aa85ac8df95373b441a2e,,,"[""angry"", ""angry"", ""angry"", ""sad"", ""fear"", ""angry"", ""sad"", ""sad"", ""sad"", ""sad""]","[""disgust"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""neutral"", ""disgust"", ""fear"", ""fear""]",0.5,0.5,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-02-01-02-04,4,sad,2,1,2,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-02-01-02-04.mp4,fa6da52b72daefd89b34624c95c651ea3d34a790dca3a2671589cd5d10797a5c,sad,,"[""fear"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""none"", ""angry"", ""sad"", ""sad"", ""fear"", ""sad"", ""angry"", ""fear"", ""fear""]",0.9,0.4,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-01-01-01-04,4,sad,1,1,1,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-01-01-01-04.mp4,62bef041e9c702da1078b9eee090f25266b8ef81214dbef1b9d0b5fa14fbc8b3,,,"[""none"", ""none"", ""neutral"", ""angry"", ""angry"", ""sad"", ""angry"", ""none"", ""angry"", ""angry""]","[""sad"", ""neutral"", ""neutral"", ""sad"", ""neutral"", ""sad"", ""neutral"", ""neutral"", ""neutral"", ""calm""]",0.5,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-04-02-01-01-04,4,sad,2,1,1,sad,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-04-02-01-01-04.mp4,bd556251b3be9f1260e843484a822575b4570dcf46a4346998a6a8b6848af138,sad,negative,"[""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad"", ""sad""]","[""sad"", ""angry"", ""sad"", ""sad"", ""sad"", ""fear"", ""fear"", ""sad"", ""fear"", ""sad""]",1.0,0.6,sad,negative,sad,negative,True,"{""face_emotion"":""sad"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-01-02-04,4,angry,1,1,2,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-01-01-02-04.mp4,d480ae8c7359b673e820440e319f4e8cdcf8cc2d239373d9f84fa4ed8ab52dff,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""disgust"", ""angry"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,0.6,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-02-02-04,4,angry,1,2,2,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-01-02-02-04.mp4,6ad11fc8ef1a5aac1ebb8544d9920d1d609bf1db36c4558584e6d811c13fe861,angry,,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""disgust"", ""angry"", ""angry"", ""angry""]","[""angry"", ""none"", ""disgust"", ""angry"", ""neutral"", ""angry"", ""neutral"", ""disgust"", ""angry"", ""disgust""]",0.9,0.4,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-02-01-02-04,4,angry,2,1,2,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-02-01-02-04.mp4,d92675c4195f183703b9cc5706d29d7268e0baed1e80b2c83ed5f519458173bf,angry,negative,"[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]","[""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry""]",1.0,1.0,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-05-01-01-01-04,4,angry,1,1,1,angry,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-05-01-01-01-04.mp4,8bd90499ffb6125c209c162340c272a970bcb3b92b40fda8f57279485bc337da,angry,,"[""disgust"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""angry"", ""calm"", ""angry"", ""disgust""]","[""disgust"", ""none"", ""angry"", ""angry"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust""]",0.7,0.5,angry,negative,angry,negative,True,"{""face_emotion"":""angry"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-01-02-04,4,fear,1,1,2,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-01-01-02-04.mp4,c9cb30db3b2e8503d72ced95fe5129653f28f86eba431f015ccec748b56feaaf,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear""]",1.0,0.8,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-02-01-04,4,fear,2,2,1,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-02-02-01-04.mp4,70256005d06056fc8e7ef6986ce62ed116059c1e9a36b529ae77ec202dbf51ad,fear,,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear""]","[""surprise"", ""fear"", ""fear"", ""angry"", ""angry"", ""fear"", ""surprise"", ""surprise"", ""fear"", ""happy""]",0.9,0.4,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-01-02-01-04,4,fear,1,2,1,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-01-02-01-04.mp4,cd9c02291ea4d9d49ed40d131c57f30545495e79c40257417b8e5e512faa449a,fear,negative,"[""fear"", ""fear"", ""angry"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""happy"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear"", ""surprise"", ""fear"", ""surprise""]",0.9,0.6,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-06-02-01-01-04,4,fear,2,1,1,fear,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-06-02-01-01-04.mp4,ef2fc6d6dc64803834035c650c50b2d987b20ffa46d35d44d333ac94a91a3492,fear,negative,"[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""fear""]","[""fear"", ""fear"", ""fear"", ""fear"", ""fear"", ""surprise"", ""fear"", ""fear"", ""surprise"", ""fear""]",1.0,0.8,fear,negative,fear,negative,True,"{""face_emotion"":""fear"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-01-01-02-04,4,disgust,1,1,2,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-01-01-02-04.mp4,acce81cf80ce2bf9bad0d75a4e9672d65169fdcad6b935db07797753503fbe9f,disgust,negative,"[""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""sad"", ""disgust"", ""sad"", ""disgust"", ""disgust"", ""disgust"", ""none"", ""none"", ""disgust""]",0.9,0.6,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-01-01-01-04,4,disgust,1,1,1,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-01-01-01-04.mp4,a5783210f014b6ba66f5ef569a0717717cd4695c453b791c6cac0d00a4c5ec6f,disgust,negative,"[""sad"", ""disgust"", ""disgust"", ""none"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""fear""]","[""angry"", ""disgust"", ""neutral"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]",0.6,0.7,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-02-02-04,4,disgust,2,2,2,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-02-02-02-04.mp4,34e4be956d48d3c4d506a941d5dc05258c0c6d50353b1dbb400979a0c787f71c,disgust,negative,"[""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""angry"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""sad""]",0.9,0.6,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",
+RAVDESS,av,01-01-07-02-01-01-04,4,disgust,2,1,1,disgust,negative,Video_Speech_Actor_04.zip,Actor_04/01-01-07-02-01-01-04.mp4,9355dd269e2311b9c9dd9122096835aad79d7135c2e39021552a55970568507c,disgust,negative,"[""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""disgust""]","[""disgust"", ""disgust"", ""disgust"", ""angry"", ""disgust"", ""disgust"", ""disgust"", ""disgust"", ""none"", ""angry""]",1.0,0.7,disgust,negative,disgust,negative,True,"{""face_emotion"":""disgust"",""voice_valence"":""negative""}",

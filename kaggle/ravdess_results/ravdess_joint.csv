@@ -1,0 +1,5 @@
+mode,reference,n,both,exact_match
+base_av,actor_intent,80,12,0.15
+base_av,human_perception,43,8,0.18604651162790697
+av,actor_intent,80,62,0.775
+av,human_perception,43,41,0.9534883720930233
