@@ -12,3 +12,5 @@ data/*.csv
 !data/splits/
 
 docs/papers/
+
+CLAUDE.md

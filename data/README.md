@@ -1,27 +1,24 @@
 # Данные
 
-В git хранится только `splits/crema_d_split.csv`. Сами датасеты и признаки — локально у каждого.
+В репозитории лежат только деление актёров (`splits/crema_d_split.csv`) и готовые признаки (`features/audio_egemaps.csv` и `features/face_au.csv`). Сами видео и аудио слишком большие, их каждый скачивает себе сам.
 
 ## CREMA-D
 
-Репозиторий: https://github.com/CheyneyComputerScience/CREMA-D
-Файлы лежат в Git LFS, поэтому нужен `git lfs`:
+Датасет лежит на GitHub у авторов: https://github.com/CheyneyComputerScience/CREMA-D. Файлы там хранятся через Git LFS, поэтому обычное «скачать ZIP» не сработает, нужен `git lfs`:
 
 ```bash
 git lfs install
 git clone https://github.com/CheyneyComputerScience/CREMA-D.git data/raw/CREMA-D
 ```
 
-Нужны папки `AudioWAV/` (голос) и `VideoFlash/` (видео, .flv). Если качать всё долго, можно
-забрать только нужное: `git lfs pull --include "AudioWAV/*"`.
+Нам нужны две папки, `AudioWAV/` со звуком и `VideoFlash/` с видео в формате .flv. Если весь датасет качать долго, можно забрать только звук командой `git lfs pull --include "AudioWAV/*"`.
 
-Имя клипа: `1001_DFA_ANG_XX` = актёр, фраза, эмоция, уровень интенсивности.
+Имя каждого ролика устроено одинаково. Например, `1001_DFA_ANG_XX` означает актёра 1001, фразу DFA, эмоцию гнев (ANG) и уровень интенсивности XX.
 
 ## RAVDESS
 
-https://zenodo.org/record/1188976 — для проверки на чужом датасете (этап слияния).
-Парсер имён RAVDESS пока не написан.
+Второй датасет, на котором можно проверить, как модель переносится на чужие данные: https://zenodo.org/record/1188976. Для наших моделей чтение его файлов пока не написано, а дообученный Qwen Артём на нём уже проверял.
 
 ## Признаки
 
-`features/face_au.csv`, `features/audio_egemaps.csv` — одна строка на клип, колонка `clip_id` обязательна.
+Файлы признаков устроены просто: одна строка на ролик, в колонке `clip_id` имя ролика, в остальных колонках числа.
